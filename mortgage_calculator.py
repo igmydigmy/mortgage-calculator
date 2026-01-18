@@ -41,7 +41,6 @@ def parse_mortgage_args() -> argparse.Namespace:
         "-t",
         "--mortgage-term",
         type=int,
-        choices=[15, 20, 30],
         default=30,
         required=False,
         help="The type/term of the mortgage (default is 30).",
